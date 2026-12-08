@@ -9,7 +9,7 @@ draft: false
 
 > **TL;DR**
 >
-> - A deferral is not a rejection. The college will read your application again with the regular decision pool.
+> - A deferral is not a rejection. The college will usually read your application again with the regular decision pool.
 > - Read the deferral letter and the college's page before you send anything. Colleges ask for different things.
 > - Get your midyear report in. Send one short update if the college allows it.
 > - Finish your other applications now, as if this college had said no.
@@ -20,13 +20,13 @@ A deferral is an odd answer to get. You waited since November, and the college s
 
 It means the college did not admit or reject you in the early round and will decide later, usually in spring. [Brown](https://admission.brown.edu/ask/early-decision) says deferred applicants "will be considered anew among the Regular Decision applicants."
 
-Timing varies, so check yours. [Dartmouth's admissions timeline](https://admissions.dartmouth.edu/apply-dartmouth) says deferred applicants hear on or before April 1. Brown notifies regular decision applicants by early April.
+Timing varies, so check yours. [Dartmouth's admissions timeline](https://admissions.dartmouth.edu/apply-dartmouth) says deferred applicants hear on or before April 1. [Brown](https://admission.brown.edu/ask/early-decision) notifies regular decision applicants by early April.
 
 A deferral is also different from a waitlist. A waitlist usually comes after the regular round, when a college is waiting to see how many admitted students enroll. A deferral means your file has not had its final read.
 
 ## Are you still bound to attend if you are deferred?
 
-Usually not, but confirm it for your college. [Penn](https://admissions.upenn.edu/how-to-apply/for-applicants) states that "Deferred applicants are released from the binding commitment of early decision" once they move to regular decision consideration.
+Often not, but confirm it for your college. [Penn](https://admissions.upenn.edu/how-to-apply/for-applicants) states that "Deferred applicants are released from the binding commitment of early decision" once they move to regular decision consideration.
 
 Look for the same kind of sentence in your letter or on the college's early decision page. If you can't find it, email the admissions office and ask. If you are released and admitted in spring, you get to compare that offer, including the financial aid, with your others.
 
@@ -48,13 +48,13 @@ As soon as your first-semester grades exist, unless the college gives a later da
 
 Here is what three colleges say:
 
-| College | What it says about deferred applicants |
+| College | What it says about the midyear report |
 |---|---|
 | [Dartmouth](https://admissions.dartmouth.edu/glossary-question/what-mid-year-report-it-required-when-it-due) | Required. The counselor should submit it in January or February |
-| [Penn](https://admissions.upenn.edu/how-to-apply/for-applicants) | Required as soon as midyear grades are available. Last cycle's page recommended February 15 |
+| [Penn](https://admissions.upenn.edu/how-to-apply/for-applicants) | Required as soon as midyear grades are available |
 | [Johns Hopkins](https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/early-decision/) | Required when available |
 
-For most applicants, this semester's grades are the clearest new information a college will get. A letter can't make up for a drop in them, so protect your coursework first.
+In our view, this semester's grades are often the clearest new information you can give a college. A letter can't make up for a drop in them, so protect your coursework first.
 
 ## Should you send a letter of continued interest?
 
@@ -114,7 +114,7 @@ Take the logistics and leave the letter to your student. Put deadlines on a shar
 
 Hold off on calling the admissions office yourself. And give it a day before you start planning. Your student may need to be disappointed before they can be practical. For the writing, the same line applies as for the essay: [help without writing it](/blog/help-with-college-essay-parents/).
 
-## Deferral checklist
+## What should be on your deferral checklist?
 
 - [ ] Read the deferral letter and portal messages
 - [ ] Confirmed whether I am released from the binding agreement
@@ -140,6 +140,6 @@ Only if the college accepts them and they add something. Dartmouth says some app
 
 ### What if my letter has nothing new in it?
 
-Wait until January. A finished project or your semester grades may give you something. If not, a short note of continued interest is enough where the college welcomes one.
+Wait until January, unless the college asks for updates sooner. A finished project or your semester grades may give you something. If not, a short note of continued interest is enough where the college welcomes one.
 
 If you want to work out what has changed since November, Mascot's free plan includes voice coaching minutes. [Create a free account](https://app.mascot-ai.com/register?utm_source=website&utm_medium=cta&utm_content=blog-deferred-early-decision-what-next), talk through your last two months, then write the update in your own words.
